@@ -139,9 +139,9 @@ export const PROJECTS = [
 ];
 
 export const LEARNING = [
-  ['Inference on Bittensor', 'The model, speech and translation calls moved onto subnets such as Chutes and Vocence, and what that costs in latency next to a centralized stack.'],
-  ['ERC-8004 validation', "The agent's identity and a replay verdict written to the registries on a testnet, so anyone can read the verdict without trusting my server."],
-  ['Attestation', 'What hardware can vouch for: running the agent inside a confidential machine, and carrying the signed proof of which code ran.'],
+  ['Evals for agents', 'Test sets, graders and an LLM judge whose own accuracy is checked against my labels. First on the front desk: the outcome of each case is written down before the run, and a test only counts if it can fail on wrong code.'],
+  ['Threat modelling', 'Writing down how an agent fails before it does: who can lie to it, tamper with its trace or talk it past a guard, and what stops each one. Started on my own front desk, then carried into an Apart Research sprint.'],
+  ['LangGraph and retrieval', 'The same front desk rebuilt as a graph beside its own loop, then retrieval over the clinic\'s rules, with every new step recorded into the same trace so replay can still check it.'],
 ];
 
 export const STACK = [
@@ -156,5 +156,5 @@ export const STACK = [
   ['Twilio and WebRTC', 'https://www.twilio.com', 'The telephony underneath voice agents: numbers, routing, voicemail detection and the quirks of real calls.'],
   ['Pipecat', 'https://github.com/pipecat-ai/pipecat', 'The voice body around an agent: speech in, speech out, turn-taking and interruptions, with the delay measured per stage.'],
   ['web3.py', 'https://web3py.readthedocs.io', 'How my Python agents reach the chain: signing attestations, submitting them, and reading the result back.'],
-  ['proof-of-agent-run', 'https://github.com/dassmod/proof-of-agent-run', "My own replay engine and trace format: what a machine can honestly re-derive about another machine's run."],
+  ['Agent tracing and replay', 'https://github.com/dassmod/proof-of-agent-run', 'Every step of an agent run recorded, so its rule-based decisions can be re-checked afterwards and the rest is marked as not checkable.'],
 ];
