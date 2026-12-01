@@ -41,7 +41,7 @@ export const STORY = [
   {
     title: 'The thing I could not name',
     when: '2026 to now',
-    html: `A hunch that something sat at the intersection of the two. I asked for a course on it, and that course became ${external(LINKS.plainstrata, '<span class="hl">Plain Strata</span>')}, the show I now publish twice a week.`,
+    html: `A hunch that something sat at the intersection of the two. I asked for a course on it, and that course became ${external(LINKS.plainstrata, '<span class="hl">Plain Strata</span>')}, the show I now publish.`,
   },
 ];
 
@@ -51,7 +51,7 @@ export const EXPERTISE = [
   ['Incident command', 'Detection, code, deploy, testing, stakeholders and resolution, end to end, including silent failures from an upstream API change.'],
   ['AI tooling for teams', 'An AI-assisted investigation and fix workflow for my team, with one human approval gate, sandboxed test loops and enforced data-safety rules.'],
   ['Contracts and the oracle pattern', 'Solidity and Foundry on testnet. EIP-712 attestations that settle proofs on Sepolia: compute off chain, verify on chain.'],
-  ['Explaining hard things', 'A show twice a week that takes one concept down to the ground and builds it back up, for people who are allergic to hype.'],
+  ['Explaining hard things', 'A show that takes one concept down to the ground and builds it back up, for people who are allergic to hype.'],
 ];
 
 export const BACKGROUND = [
@@ -69,7 +69,7 @@ export const WORK = [
     roles: ['Solution Engineer'],
     live: true,
     text: [
-      'I build and run AI voice agents on an AI voice agent platform, and the booking integrations behind them. I owned the dental vertical for seven months, write code on the core platform, and run incidents end to end.',
+      'I build and run AI voice agents on an AI voice agent platform, and the booking integrations behind them. I owned the dental vertical for seven months, write code on the core platform, and run incidents end to end. Built more than 50 agents from scratch in the first year.',
       'I built an AI-assisted investigation and fix workflow for my team, and was acting team lead for a stretch.',
     ],
   },
@@ -108,7 +108,7 @@ export const PROJECTS = [
     href: 'https://github.com/dassmod/auditable-front-desk',
     status: 'public',
     live: true,
-    text: 'A receptionist agent for a fictional clinic, where every booking leaves a record a stranger can re-check. The model proposes, plain-code guards decide, and every decision is replayed afterwards. It runs as a text agent; an HTTP API, retrieval over the clinic\'s rules and a scored test set come next, then a voice.',
+    text: 'A receptionist agent for a fictional clinic, where every booking leaves a record a stranger can re-check. The model proposes, plain-code guards decide, and every decision is replayed afterwards. It runs as a chat page over an HTTP API, packaged with Docker; retrieval over the clinic\'s rules and a scored test set come next. Voice is an early prototype: it connects browser audio and does not yet transcribe or reply.',
   },
   {
     title: 'proof-of-agent-run',
@@ -123,6 +123,13 @@ export const PROJECTS = [
     href: 'https://github.com/dassmod/smart-repetition-agent',
     status: 'public',
     text: 'A tutor that reads my notes, asks real questions, adapts at runtime, and settles a signed proof of what I studied on Ethereum Sepolia. Compute off chain, verify on chain.',
+  },
+  {
+    title: 'independent-witnesses',
+    repo: 'independent-witnesses',
+    href: 'https://github.com/dassmod/independent-witnesses',
+    status: 'public',
+    text: 'A preregistered comparison of AI-written and human-written Community Notes on the same post. Apart Research AI x Epistemics Sprint.',
   },
   {
     title: 'Agent companions',
